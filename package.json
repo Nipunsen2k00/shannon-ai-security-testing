@@ -1,0 +1,11 @@
+{
+    "name": "shannon-root",
+    "private": true,
+    "scripts": {
+        "dev": "npm run dev --prefix shannon",
+        "build": "npm run build --prefix shannon",
+        "start": "npm start --prefix shannon",
+        "install:all": "npm install --prefix shannon",
+        "temporal:server": "npm run temporal:server --prefix shannon"
+    }
+}
